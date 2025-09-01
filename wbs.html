@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>사무보조(SAMUBOZO) 시스템 WBS 계획서 (최종)</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+      @import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap");
+      body {
+        font-family: "Inter", sans-serif;
+        background-color: #f3f4f6;
+      }
+      .container {
+        max-width: 1200px;
+      }
+      h1,
+      h2,
+      h3 {
+        font-weight: 700;
+      }
+    </style>
+  </head>
+  <body class="p-4 md:p-8 lg:p-12">
+    <div class="container mx-auto bg-white p-6 md:p-10 rounded-xl shadow-lg">
+      <header class="mb-8 border-b pb-6">
+        <h1
+          class="text-2xl md:text-3xl lg:text-4xl font-bold text-center text-gray-800"
+        >
+          🏢 사무보조(SAMUBOZO) 시스템 WBS 계획서
+        </h1>
+      </header>
+
+      <section class="mb-8">
+        <br />
+        <h2 class="text-xl md:text-2xl font-bold text-gray-800 mb-4">
+          📊 WBS 개요
+        </h2>
+        <div class="overflow-x-auto">
+          <table
+            class="min-w-full bg-white rounded-lg shadow-inner text-sm md:text-base"
+          >
+            <thead class="bg-gray-100">
+              <tr>
+                <th
+                  class="py-3 px-4 text-left font-medium text-gray-600 border-b"
+                >
+                  항목
+                </th>
+                <th
+                  class="py-3 px-4 text-left font-medium text-gray-600 border-b"
+                >
+                  내용
+                </th>
+              </tr>
+            </thead>
+            <tbody class="text-gray-700">
+              <tr>
+                <td class="py-2 px-4 border-b font-semibold">프로젝트명</td>
+                <td class="py-2 px-4 border-b">사무보조(SAMUBOZO)</td>
+              </tr>
+              <tr>
+                <td class="py-2 px-4 border-b font-semibold">작성 일자</td>
+                <td class="py-2 px-4 border-b">2025년 06월 20일</td>
+              </tr>
+              <tr>
+                <td class="py-2 px-4 border-b font-semibold">개발 기간</td>
+                <td class="py-2 px-4 border-b">2025년 6월 20일 ~ 8월 13일</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+      <br />
+
+      <section class="mb-8 border-t pt-8">
+        <h2 class="text-xl md:text-2xl font-bold text-gray-800 mb-4">
+          📋 WBS 상세 계획
+        </h2>
+        <div class="overflow-x-auto">
+          <table
+            class="min-w-full bg-white rounded-lg shadow-inner text-xs md:text-sm"
+          >
+            <thead class="bg-gray-100">
+              <tr>
+                <th
+                  class="py-2 px-2 text-left font-medium text-gray-600 border-b"
+                >
+                  WBS 번호
+                </th>
+                <th
+                  class="py-2 px-2 text-left font-medium text-gray-600 border-b"
+                >
+                  작업명
+                </th>
+                <th
+                  class="py-2 px-2 text-left font-medium text-gray-600 border-b"
+                >
+                  담당자
+                </th>
+                <th
+                  class="py-2 px-2 text-left font-medium text-gray-600 border-b"
+                >
+                  기간
+                </th>
+                <th
+                  class="py-2 px-2 text-left font-medium text-gray-600 border-b"
+                >
+                  상태
+                </th>
+              </tr>
+            </thead>
+            <tbody class="text-gray-700">
+              <tr>
+                <td class="py-1 px-2 border-b font-semibold bg-gray-50">1</td>
+                <td class="py-1 px-2 border-b font-semibold bg-gray-50">
+                  프로젝트 기획 및 설계
+                </td>
+                <td class="py-1 px-2 border-b bg-gray-50">전체</td>
+                <td class="py-1 px-2 border-b bg-gray-50">6/20~7/1</td>
+                <td class="py-1 px-2 border-b text-blue-600 bg-gray-50">
+                  📋 계획
+                </td>
+              </tr>
+              <tr>
+                <td class="py-1 px-2 border-b">1.1</td>
+                <td class="py-1 px-2 border-b">
+                  └ 요구사항 정의 및 기획서 작성
+                </td>
+                <td class="py-1 px-2 border-b">전체</td>
+                <td class="py-1 px-2 border-b">6/20~6/25</td>
+                <td class="py-1 px-2 border-b text-blue-600">📋 계획</td>
+              </tr>
+              <tr>
+                <td class="py-1 px-2 border-b">1.2</td>
+                <td class="py-1 px-2 border-b">
+                  └ 시스템 아키텍처 및 ERD 설계
+                </td>
+                <td class="py-1 px-2 border-b">전체</td>
+                <td class="py-1 px-2 border-b">6/26~6/27</td>
+                <td class="py-1 px-2 border-b text-blue-600">📋 계획</td>
+              </tr>
+              <tr>
+                <td class="py-1 px-2 border-b">1.3</td>
+                <td class="py-1 px-2 border-b">└ API 명세서 작성</td>
+                <td class="py-1 px-2 border-b">전체</td>
+                <td class="py-1 px-2 border-b">6/30~7/1</td>
+                <td class="py-1 px-2 border-b text-blue-600">📋 계획</td>
+              </tr>
+              <tr>
+                <td class="py-1 px-2 border-b font-semibold bg-gray-50">2</td>
+                <td class="py-1 px-2 border-b font-semibold bg-gray-50">
+                  개발 환경 구축
+                </td>
+                <td class="py-1 px-2 border-b bg-gray-50">주영찬, 전체</td>
+                <td class="py-1 px-2 border-b bg-gray-50">7/2~7/4</td>
+                <td class="py-1 px-2 border-b text-blue-600 bg-gray-50">
+                  📋 계획
+                </td>
+              </tr>
+              <tr>
+                <td class="py-1 px-2 border-b">2.1</td>
+                <td class="py-1 px-2 border-b">
+                  └ 기반 인프라 서비스 개발 (Config, Gateway)
+                </td>
+                <td class="py-1 px-2 border-b">주영찬</td>
+                <td class="py-1 px-2 border-b">7/2~7/3</td>
+                <td class="py-1 px-2 border-b text-blue-600">📋 계획</td>
+              </tr>
+              <tr>
+                <td class="py-1 px-2 border-b">2.2</td>
+                <td class="py-1 px-2 border-b">
+                  └ 프론트엔드 SPA 기본 구조 구현
+                </td>
+                <td class="py-1 px-2 border-b">전체</td>
+                <td class="py-1 px-2 border-b">7/4</td>
+                <td class="py-1 px-2 border-b text-blue-600">📋 계획</td>
+              </tr>
+              <tr>
+                <td class="py-1 px-2 border-b font-semibold bg-gray-50">3</td>
+                <td class="py-1 px-2 border-b font-semibold bg-gray-50">
+                  프론트엔드 기능 구현
+                </td>
+                <td class="py-1 px-2 border-b bg-gray-50">전체</td>
+                <td class="py-1 px-2 border-b bg-gray-50">7/7~7/25</td>
+                <td class="py-1 px-2 border-b text-blue-600 bg-gray-50">
+                  📋 계획
+                </td>
+              </tr>
+              <tr>
+                <td class="py-1 px-2 border-b">3.1</td>
+                <td class="py-1 px-2 border-b">
+                  └ 인사/인증/증명서 기능 UI 구현
+                </td>
+                <td class="py-1 px-2 border-b">김예은</td>
+                <td class="py-1 px-2 border-b">7/7~7/25</td>
+                <td class="py-1 px-2 border-b text-blue-600">📋 계획</td>
+              </tr>
+              <tr>
+                <td class="py-1 px-2 border-b">3.2</td>
+                <td class="py-1 px-2 border-b">
+                  └ 근태/결재/휴가 기능 UI 구현
+                </td>
+                <td class="py-1 px-2 border-b">신현국</td>
+                <td class="py-1 px-2 border-b">7/7~7/25</td>
+                <td class="py-1 px-2 border-b text-blue-600">📋 계획</td>
+              </tr>
+              <tr>
+                <td class="py-1 px-2 border-b">3.3</td>
+                <td class="py-1 px-2 border-b">
+                  └ 커뮤니케이션/일정 기능 UI 구현
+                </td>
+                <td class="py-1 px-2 border-b">이호영</td>
+                <td class="py-1 px-2 border-b">7/7~7/25</td>
+                <td class="py-1 px-2 border-b text-blue-600">📋 계획</td>
+              </tr>
+              <tr>
+                <td class="py-1 px-2 border-b">3.4</td>
+                <td class="py-1 px-2 border-b">└ 급여관리 기능 UI 구현</td>
+                <td class="py-1 px-2 border-b">주영찬</td>
+                <td class="py-1 px-2 border-b">7/7~7/25</td>
+                <td class="py-1 px-2 border-b text-blue-600">📋 계획</td>
+              </tr>
+              <tr>
+                <td class="py-1 px-2 border-b font-semibold bg-gray-50">4</td>
+                <td class="py-1 px-2 border-b font-semibold bg-gray-50">
+                  백엔드 마이크로서비스 개발
+                </td>
+                <td class="py-1 px-2 border-b bg-gray-50">전체</td>
+                <td class="py-1 px-2 border-b bg-gray-50">7/7~7/25</td>
+                <td class="py-1 px-2 border-b text-blue-600 bg-gray-50">
+                  📋 계획
+                </td>
+              </tr>
+              <tr>
+                <td class="py-1 px-2 border-b">4.1</td>
+                <td class="py-1 px-2 border-b">
+                  └ 인사/인증/증명서 서비스 개발
+                </td>
+                <td class="py-1 px-2 border-b">김예은</td>
+                <td class="py-1 px-2 border-b">7/7~7/25</td>
+                <td class="py-1 px-2 border-b text-blue-600">📋 계획</td>
+              </tr>
+              <tr>
+                <td class="py-1 px-2 border-b">4.2</td>
+                <td class="py-1 px-2 border-b">└ 근태/결재/휴가 서비스 개발</td>
+                <td class="py-1 px-2 border-b">신현국</td>
+                <td class="py-1 px-2 border-b">7/7~7/25</td>
+                <td class="py-1 px-2 border-b text-blue-600">📋 계획</td>
+              </tr>
+              <tr>
+                <td class="py-1 px-2 border-b">4.3</td>
+                <td class="py-1 px-2 border-b">
+                  └ 커뮤니케이션/일정 서비스 개발
+                </td>
+                <td class="py-1 px-2 border-b">이호영</td>
+                <td class="py-1 px-2 border-b">7/7~7/25</td>
+                <td class="py-1 px-2 border-b text-blue-600">📋 계획</td>
+              </tr>
+              <tr>
+                <td class="py-1 px-2 border-b">4.4</td>
+                <td class="py-1 px-2 border-b">└ 급여관리 서비스 개발</td>
+                <td class="py-1 px-2 border-b">주영찬</td>
+                <td class="py-1 px-2 border-b">7/7~7/25</td>
+                <td class="py-1 px-2 border-b text-blue-600">📋 계획</td>
+              </tr>
+              <tr>
+                <td class="py-1 px-2 border-b font-semibold bg-gray-50">5</td>
+                <td class="py-1 px-2 border-b font-semibold bg-gray-50">
+                  CI/CD 및 배포 인프라 구축
+                </td>
+                <td class="py-1 px-2 border-b bg-gray-50">이호영</td>
+                <td class="py-1 px-2 border-b bg-gray-50">7/28~8/1</td>
+                <td class="py-1 px-2 border-b text-blue-600 bg-gray-50">
+                  📋 계획
+                </td>
+              </tr>
+              <tr>
+                <td class="py-1 px-2 border-b">5.1</td>
+                <td class="py-1 px-2 border-b">
+                  └ Jenkins CI/CD 파이프라인 구축
+                </td>
+                <td class="py-1 px-2 border-b">이호영</td>
+                <td class="py-1 px-2 border-b">7/28~7/29</td>
+                <td class="py-1 px-2 border-b text-blue-600">📋 계획</td>
+              </tr>
+              <tr>
+                <td class="py-1 px-2 border-b">5.2</td>
+                <td class="py-1 px-2 border-b">
+                  └ Docker 이미지 빌드 및 ECR 푸시 자동화
+                </td>
+                <td class="py-1 px-2 border-b">이호영</td>
+                <td class="py-1 px-2 border-b">7/30</td>
+                <td class="py-1 px-2 border-b text-blue-600">📋 계획</td>
+              </tr>
+              <tr>
+                <td class="py-1 px-2 border-b">5.3</td>
+                <td class="py-1 px-2 border-b">
+                  └ EKS 클러스터 및 ArgoCD 배포 환경 구성
+                </td>
+                <td class="py-1 px-2 border-b">이호영</td>
+                <td class="py-1 px-2 border-b">7/31~8/1</td>
+                <td class="py-1 px-2 border-b text-blue-600">📋 계획</td>
+              </tr>
+              <tr>
+                <td class="py-1 px-2 border-b font-semibold bg-gray-50">6</td>
+                <td class="py-1 px-2 border-b font-semibold bg-gray-50">
+                  통합 테스트 및 최종 마무리
+                </td>
+                <td class="py-1 px-2 border-b bg-gray-50">전체</td>
+                <td class="py-1 px-2 border-b bg-gray-50">8/4~8/13</td>
+                <td class="py-1 px-2 border-b text-blue-600 bg-gray-50">
+                  📋 계획
+                </td>
+              </tr>
+              <tr>
+                <td class="py-1 px-2 border-b">6.1</td>
+                <td class="py-1 px-2 border-b">
+                  └ 전체 시스템 통합 테스트 및 피드백 반영
+                </td>
+                <td class="py-1 px-2 border-b">전체</td>
+                <td class="py-1 px-2 border-b">8/4~8/8</td>
+                <td class="py-1 px-2 border-b text-blue-600">📋 계획</td>
+              </tr>
+              <tr>
+                <td class="py-1 px-2 border-b">6.2</td>
+                <td class="py-1 px-2 border-b">└ 최종 배포 및 시연 준비</td>
+                <td class="py-1 px-2 border-b">전체</td>
+                <td class="py-1 px-2 border-b">8/11~8/12</td>
+                <td class="py-1 px-2 border-b text-blue-600">📋 계획</td>
+              </tr>
+              <tr>
+                <td class="py-1 px-2 border-b">6.3</td>
+                <td class="py-1 px-2 border-b">└ 프로젝트 발표 및 회고</td>
+                <td class="py-1 px-2 border-b">전체</td>
+                <td class="py-1 px-2 border-b">8/13</td>
+                <td class="py-1 px-2 border-b text-blue-600">📋 계획</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="mb-8 border-t pt-8">
+        <h2 class="text-xl md:text-2xl font-bold text-gray-800 mb-4">
+          👥 담당자별 역할 (Roles)
+        </h2>
+        <div class="grid md:grid-cols-2 lg:grid-cols-2 gap-6">
+          <div class="bg-gray-50 p-4 rounded-lg shadow-sm">
+            <h3 class="text-lg font-semibold text-gray-700">신현국 (PM)</h3>
+            <p class="text-sm text-gray-500 mb-2">
+              담당: 프로젝트 총괄, 근태/결재 도메인 개발 (Front/Back)
+            </p>
+            <ul
+              class="list-disc list-inside space-y-1 text-gray-600 pl-4 text-sm"
+            >
+              <li>attendance-service, approval-service, vacation-service</li>
+            </ul>
+          </div>
+          <div class="bg-gray-50 p-4 rounded-lg shadow-sm">
+            <h3 class="text-lg font-semibold text-gray-700">김예은</h3>
+            <p class="text-sm text-gray-500 mb-2">
+              담당: 인사/인증 도메인 개발 (Front/Back)
+            </p>
+            <ul
+              class="list-disc list-inside space-y-1 text-gray-600 pl-4 text-sm"
+            >
+              <li>hr-service, auth-service, certificate-service</li>
+            </ul>
+          </div>
+          <div class="bg-gray-50 p-4 rounded-lg shadow-sm">
+            <h3 class="text-lg font-semibold text-gray-700">이호영</h3>
+            <p class="text-sm text-gray-500 mb-2">
+              담당: 기능 개발 및 배포 자동화 (Front/Back & CI/CD)
+            </p>
+            <ul
+              class="list-disc list-inside space-y-1 text-gray-600 pl-4 text-sm"
+            >
+              <li>
+                message-service, schedule-service, notification-service,
+                chatbot-service
+              </li>
+              <li>CI/CD 파이프라인 구축 (Jenkins, ArgoCD)</li>
+            </ul>
+          </div>
+          <div class="bg-gray-50 p-4 rounded-lg shadow-sm">
+            <h3 class="text-lg font-semibold text-gray-700">주영찬</h3>
+            <p class="text-sm text-gray-500 mb-2">
+              담당: 백엔드 인프라 및 급여 도메인 개발 (Front/Back)
+            </p>
+            <ul
+              class="list-disc list-inside space-y-1 text-gray-600 pl-4 text-sm"
+            >
+              <li>payroll-service (급여 도메인)</li>
+              <li>공통 서비스 (Config, Gateway)</li>
+              <li>발표</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="border-t pt-8">
+        <h2 class="text-xl md:text-2xl font-bold text-gray-800 mb-4">
+          🛠️ 개발 기술 스택 (Tech Stack)
+        </h2>
+        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+          <div>
+            <h3 class="text-lg font-semibold text-gray-700 mb-2">
+              프론트엔드 (Frontend)
+            </h3>
+            <ul
+              class="list-disc list-inside space-y-1 text-gray-600 pl-4 text-sm"
+            >
+              <li><b>Framework:</b> React 19</li>
+              <li><b>Language:</b> JavaScript</li>
+              <li><b>Styling:</b> SCSS</li>
+              <li><b>State Management:</b> Context API</li>
+              <li><b>Communication:</b> Axios</li>
+            </ul>
+          </div>
+          <div>
+            <h3 class="text-lg font-semibold text-gray-700 mb-2">
+              백엔드 (Backend)
+            </h3>
+            <ul
+              class="list-disc list-inside space-y-1 text-gray-600 pl-4 text-sm"
+            >
+              <li><b>Language:</b> Java (JDK 17)</li>
+              <li><b>Framework:</b> Spring Boot 3.3, Spring Cloud</li>
+              <li><b>Database:</b> MySQL (on Amazon RDS)</li>
+              <li><b>Build Tool:</b> Gradle</li>
+              <li><b>Communication:</b> REST API, Feign Client</li>
+            </ul>
+          </div>
+          <div>
+            <h3 class="text-lg font-semibold text-gray-700 mb-2">
+              인프라 & CI/CD (Infra & CI/CD)
+            </h3>
+            <ul
+              class="list-disc list-inside space-y-1 text-gray-600 pl-4 text-sm"
+            >
+              <li><b>Cloud:</b> AWS (EC2, EKS, ECR, S3)</li>
+              <li><b>Container:</b> Docker</li>
+              <li><b>Orchestration:</b> Kubernetes</li>
+              <li><b>CI/CD:</b> Jenkins, ArgoCD (GitOps)</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+    </div>
+  </body>
+</html>
